@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Metra — Personal Finance</title>
+  <meta name="description" content="Metra: a clean personal finance tracker for income, expenses, budgets and accounts." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar (desktop / tablet) -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">M</div>
+        <div class="brand-text">
+          <strong>Metra</strong>
+          <span>Personal finance</span>
+        </div>
+      </div>
+      <nav id="sidebar-nav" class="nav"></nav>
+      <div class="sidebar-foot">
+        <div class="data-note">
+          <span>🔒</span> Data is stored locally in this browser only.
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main column -->
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-title" id="topbar-title">Dashboard</div>
+        <div class="topbar-actions">
+          <button id="theme-toggle" class="icon-btn theme-toggle" title="Toggle theme" aria-label="Toggle theme">🌙</button>
+        </div>
+      </header>
+
+      <main id="view-root" class="view"></main>
+    </div>
+
+    <!-- Mobile bottom nav -->
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Primary"></nav>
+
+    <!-- Floating add button (mobile) -->
+    <button id="fab" class="fab" aria-label="Add transaction">＋</button>
+
+    <!-- Modal + toast mounts -->
+    <div id="modal-root"></div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
